@@ -8,6 +8,8 @@ A molecular dynamics simulation code is implemented for relativistic and electro
 
 One needs files in the simulation: 1) @cnt3-3p8Ca.f03: Molecular dynamics simulation code, 2) param_em3p8_Ca.h: Common parameters of this simulation, 3) Cntemp_config.STARTC: figure parameters, 4) p_config_ss.xyz_D150 and P135 of pellet electrons, H, C and Au ions. The program is written in Fortran 2003 and MPI of ver.3 for parallelization.
 
+The description of each subroutine and important lines of, for example, @a_cnt3-3p8Ca.f03 and @3ddisppC.f03 to be shown later, is written as comments of the simulation code and post-script programs. Initial 70 lines of the file @cnt3-3p8Ca.f03 are devoted to give the title, references, summary of subroutines and remarks of the simulation code. In the major subroutine /moldyn/, (i) the magnetic field is advanced, (ii) current density is calculated and the transverse electric field is advanced, (iii) the correction of the longitudinal electric field is made, (iv) the longitudinal electric field is added, (v) the forces are calculated, and (vi) positions and momenta of particles are advanced toward the next time step.
+
 ### Courant Condition and Real Mass Simulation ###
 
 It is noted, however, that the Gauss's law must be corrected for t>0 time steps as finite errors in the divergence term accumulate. That is the reason why the longitudinal electric field as above is used in the discrete coordinate space in any method. But, the relativistic formulae /vec{v}= \vec{p}/(sqrt(m^2 +(px^2 +py^2 +pz^2)/c^2)) is valid in the nanoscale cases (Ref. 1). Also, all the explicit simulation code must satisfy the Courant condition, that is, Dx(length)/Dt(time step) > c, the speed of light. Otherwise, a simulation is overflown quite shortly.
