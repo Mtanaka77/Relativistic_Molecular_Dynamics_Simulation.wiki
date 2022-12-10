@@ -10,7 +10,7 @@ One needs files in the simulation: 1) @cnt3-3p8Ca.f03: Molecular dynamics simula
 
 ### Courant Condition and Real Mass Simulation ###
 
-It is noted, however, that the Gauss's equation must be corrected for t>0 time steps as finite errors accumulate in the divergence term. This is true if a discrete coordinate space is used in any method. Also, all explicit simulation code must satisfy the Courant condition, that is, Dx(length)/Dt(time step) > c, the speed of light. Otherwise, a simulation is overflown shortly.
+It is noted, however, that the Gauss's law must be corrected for t>0 time steps as finite errors in the divergence term accumulate. That is the reason why the longitudinal electric field as above is used in the discrete coordinate space in any method. But, the relativistic formulae /vec{v}= \vec{p}/(sqrt(m^2 +(px^2 +py^2 +pz^2)/c^2)) is valid in the nanoscale cases (Ref. 1). Also, all the explicit simulation code must satisfy the Courant condition, that is, Dx(length)/Dt(time step) > c, the speed of light. Otherwise, a simulation is overflown quite shortly.
 
 A simulation of the nanotube accelerator is set up by putting pellets of H, C and Au atoms and associated electrons at null velocity. Electromagnetic monochromatic waves at the wavelength 800 nm are travelling from the negative direction toward the origin and then go out to the positive direction. The pellets at the origin are irradiated by these waves and are ejected to ion perpenducular and electron parallel directions toward an open space. The final energies for laser intensity 10^22 W/cm^2 are around 30-40 MeV in 20-40 fs, which is shown by animation movies at my homepage.
 
