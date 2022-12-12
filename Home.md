@@ -12,7 +12,7 @@ The description of each subroutine and important lines of, for example, @a_cnt3-
 
 ### Courant Condition and Real Mass Simulation ###
 
-It is noted, however, that the Gauss's law must be corrected for t>0 time steps as finite errors in the divergence term accumulate. That is the reason why the longitudinal electric field as above is used in the discrete coordinate space in any method. But, the relativistic formulae /vec{v}= \vec{p}/(sqrt(m^2 +(px^2 +py^2 +pz^2)/c^2)) is valid in the nanoscale cases (Ref. 1). Also, all the explicit simulation code must satisfy the Courant condition, that is, Dx(length)/Dt(time step) > c, the speed of light. Otherwise, a simulation is overflown quite shortly.
+It is noted, however, that the Gauss's law must be corrected for t>0 time steps as finite errors in the divergence term accumulate. That is the reason why the longitudinal electric field as above is used in the discrete coordinate space in any method. But, the relativistic formulae /vec{v}= \vec{p}/(sqrt(m^2 +(px^2 +py^2 +pz^2)/c^2)) is valid in the nanoscale cases (Ref. 1 and Ref. 2). Also, all the explicit simulation code must satisfy the Courant condition, that is, Dx(length)/Dt(time step) > c, the speed of light. Otherwise, a simulation is overflown quite shortly.
 
 A simulation of the nanotube accelerator is set up by putting pellets of H, C and Au atoms and associated electrons at null velocity. Electromagnetic monochromatic waves at the wavelength 800 nm are travelling from the negative direction toward the origin and then go out to the positive direction. The pellets at the origin are irradiated by these waves and are ejected to ion perpenducular and electron parallel directions toward an open space. The final energies for laser intensity 10^22 W/cm^2 are around 30-40 MeV in 20-40 fs, which is shown by animation movies at my homepage.
 
@@ -53,4 +53,6 @@ The heavy load of many particles is generally divided on parallel processors whi
 
 ### References: ###
 
-M. Tanaka and M. Murakami, Relativistic and electromagnetic molecular dynamics simulations for a carbon-gold nanotube accelerator, Computer Physics Communications, 241, 56-63 (2019).
+1. M. Tanaka and M. Murakami, Relativistic and electromagnetic molecular dynamics simulations for a carbon-gold nanotube accelerator, Computer Physics Communications, 241, 56-63 (2019).
+
+2. M. Tanaka, A simulation of low-frequency electromagnetic phenomena in kinetic plasmas of three dimensions, J.Comput. Phys., 107, 124-145 (1993).
