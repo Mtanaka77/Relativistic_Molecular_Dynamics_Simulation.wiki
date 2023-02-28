@@ -2,10 +2,10 @@ PDF plots are ~/Mtanaka77/Relativistic_and_Electromagnetic_Molecular_Dynamics_Si
 
 ## Relativistic and Electromagnetic Molecular Dynamics Simulation for Nanoscale Phenomena ##
 
-As logos of "Open Internet Access by Molecular Dynamics Simulations", we are showing three themes 
+As logos of "Open Internet Access by Molecular Dynamics Simulations", we are showing a couple of themes 
 in https://github.com/Mtanaka77/.
 Namely, "Relativistic and Electromagnetic Molecular Dynamics Simulation for Nanoscale Phenomena", 
-"Large-scale Electromagnetic Particle-in-Cell Simulation", and "SIESTA on Vector-Parallel Clusters".
+"Large-scale Electromagnetic Particle-in-Cell Simulation", and "SIESTA on Vector-Parallel Clusters". .
 
 
 ### Molecular Dynamics Simulation: CGS Units and Necessary Files ###
