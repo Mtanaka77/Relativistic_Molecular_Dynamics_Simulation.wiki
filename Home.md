@@ -1,4 +1,4 @@
-PDF plots are ~/Mtanaka77/molecular_dynamics/
+PDF plots are ~/Mtanaka77/Relativistic_and_Electromagnetic_Molecular_Dynamics_Simulation
 
 ## Relativistic and Electromagnetic Molecular Dynamics Simulation for Nanoscale Phenomena ##
 
