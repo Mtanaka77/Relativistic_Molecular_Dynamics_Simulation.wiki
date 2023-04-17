@@ -1,9 +1,7 @@
-PDF plots are ~/Mtanaka77/Relativistic_and_Electromagnetic_Molecular_Dynamics_Simulation
+## Relativistic and Electromagnetic Molecular Dynamics Simulation for Nanoscale Phenomena ##
 
 As "Open Internet Access by Molecular Dynamics Simulations", a couple of various codes are shown in https://github.com/Mtanaka77/, which are "Relativistic and Electromagnetic Molecular Dynamics Simulation for Nanoscale Phenomena", "Large-scale Electromagnetic Particle-in-Cell Simulation", and "SIESTA on Vector-Parallel Clusters". This page is discussed on the relativistic and nanoscale molecular dynamics simulations, Computer Physics Communications (2019, Ref. 1). You may visit companion pages other than the "Relativistic and Electromagnetic Molecular Dynamics Simulation".
 
-
-## Relativistic and Electromagnetic Molecular Dynamics Simulation for Nanoscale Phenomena ##
 
 ### Molecular Dynamics Simulation: CGS Units and Necessary Files ###
 
@@ -25,10 +23,6 @@ A simulation of the nanotube accelerator is set up by putting pellets of H, C an
     mpich-4.0.2: ./configure --prefix=/opt/pgi/mpich-4.0.2 2>&1 | tee conf.txt
 
     fftw3-3.3.10: ./configure --disable-shared --enable-maintainer-mode --enable-threads --prefix=/opt/pgi/fftw3
-
-(Old) mpich-3.2: env CC=pgcc FC=pgfortran F77=pgfortran CXX=pgcpp CFLAGS=-fast FCFLAGS=-fast FFLAGS=-fast CXXFLAGS=-fast ./configure --prefix=/opt/pgi/mpich-3.2 --disable-cxx & configure.log
-
-(Old) fftw-3.3.5: env CC=pgcc CFLAGS="-fast -Minfo -fPIC" F77=pgfortran FFLAGS="-fast -Minfo" MPICC=mpicc ./configure --enable-threads --enable-sse2 --enable-openmp --enable-shared --enable-mpi --prefix=/opt/pgi/fftw3
 
     mpif90 @a_cnt3-3p8Ca.f03 needs param_em3p8_Ca.h, Cntemp_config.STARTC, p_config_ss.xyz_P135 and p_config_ss.xyz_D150.
 
